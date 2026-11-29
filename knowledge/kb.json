@@ -130,6 +130,18 @@
         }
       ]
     },
+    "AffrescoUI": {
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "rounds": [
+        {
+          "date": "2026-11-29",
+          "investors": null,
+          "round": null
+        }
+      ]
+    },
     "Agent Remote": {
       "count": 1,
       "first_seen": "2026-11-03",
@@ -1241,6 +1253,18 @@
           "date": "2026-07-22",
           "investors": [],
           "round": "not specified"
+        }
+      ]
+    },
+    "Compunity": {
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "rounds": [
+        {
+          "date": "2026-11-29",
+          "investors": null,
+          "round": null
         }
       ]
     },
@@ -5427,6 +5451,18 @@
         }
       ]
     },
+    "WebBrain": {
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "rounds": [
+        {
+          "date": "2026-11-29",
+          "investors": null,
+          "round": null
+        }
+      ]
+    },
     "WhiskeySockets": {
       "count": 1,
       "first_seen": "2026-07-31",
@@ -7934,9 +7970,9 @@
       "notes": []
     },
     "AI Agents": {
-      "count": 110,
+      "count": 111,
       "first_seen": "2026-06-20",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "notes": []
     },
     "AI Benchmarks": {
@@ -8096,9 +8132,9 @@
       "notes": []
     },
     "AI Workflow": {
-      "count": 81,
+      "count": 82,
       "first_seen": "2026-06-22",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "notes": []
     },
     "AI Workflow Integration": {
@@ -8375,6 +8411,12 @@
       "count": 1,
       "first_seen": "2026-07-26",
       "last_seen": "2026-07-26",
+      "notes": []
+    },
+    "Browser Agent": {
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
       "notes": []
     },
     "Browser-based Multidimensional Modeling": {
@@ -8882,9 +8924,9 @@
       "notes": []
     },
     "Generative Modeling": {
-      "count": 76,
+      "count": 77,
       "first_seen": "2026-06-23",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "notes": []
     },
     "Generative Modeling (LLMs)": {
@@ -9008,9 +9050,9 @@
       "notes": []
     },
     "LLM": {
-      "count": 97,
+      "count": 98,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "notes": []
     },
     "LLM (Codex)": {
@@ -9133,6 +9175,12 @@
       "last_seen": "2026-08-19",
       "notes": []
     },
+    "Local LLM": {
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "notes": []
+    },
     "Local processing": {
       "count": 1,
       "first_seen": "2026-08-16",
@@ -9199,6 +9247,12 @@
       "last_seen": "2026-10-09",
       "notes": []
     },
+    "Malware Detection": {
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "notes": []
+    },
     "Market Microstructure": {
       "count": 1,
       "first_seen": "2026-11-28",
@@ -9245,6 +9299,12 @@
       "count": 1,
       "first_seen": "2026-08-09",
       "last_seen": "2026-08-09",
+      "notes": []
+    },
+    "Model Compression": {
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
       "notes": []
     },
     "Model Distillation": {
@@ -10360,9 +10420,9 @@
       "notes": []
     },
     "AI Agents": {
-      "count": 10,
+      "count": 11,
       "first_seen": "2026-07-04",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-11-29",
       "notes": []
     },
     "AI Agents / Agentic Infrastructure": {
@@ -10378,9 +10438,9 @@
       "notes": []
     },
     "AI Application Layer": {
-      "count": 121,
+      "count": 122,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "notes": []
     },
     "AI Benchmarking": {
@@ -10390,9 +10450,9 @@
       "notes": []
     },
     "AI Confidence Gap": {
-      "count": 91,
+      "count": 92,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "notes": []
     },
     "AI Cost Optimization": {
@@ -10414,9 +10474,9 @@
       "notes": []
     },
     "AI Engineering": {
-      "count": 107,
+      "count": 108,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "notes": []
     },
     "AI Engineering and Optimization": {
@@ -10486,9 +10546,9 @@
       "notes": []
     },
     "AI Model Optimization": {
-      "count": 3,
+      "count": 4,
       "first_seen": "2026-09-07",
-      "last_seen": "2026-10-14",
+      "last_seen": "2026-11-29",
       "notes": []
     },
     "AI Model Optimization & Cost Efficiency": {
@@ -10558,9 +10618,9 @@
       "notes": []
     },
     "AI Workflow": {
-      "count": 7,
+      "count": 8,
       "first_seen": "2026-07-15",
-      "last_seen": "2026-09-24",
+      "last_seen": "2026-11-29",
       "notes": []
     },
     "AI adoption in Southeast Asia (aviation)": {
@@ -10624,9 +10684,9 @@
       "notes": []
     },
     "Agentic Infrastructure": {
-      "count": 114,
+      "count": 115,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "notes": []
     },
     "Agritech": {
@@ -11194,9 +11254,9 @@
       "notes": []
     },
     "Generative Modeling": {
-      "count": 41,
+      "count": 42,
       "first_seen": "2026-06-26",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
       "notes": []
     },
     "Generative modeling": {

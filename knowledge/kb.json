@@ -367,9 +367,9 @@
       ]
     },
     "Anthropic": {
-      "count": 50,
+      "count": 51,
       "first_seen": "2026-06-22",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-30",
       "rounds": [
         {
           "date": "2026-06-22",
@@ -638,6 +638,11 @@
           "date": "2026-11-28",
           "investors": "N/A",
           "round": "Product Issue/Research"
+        },
+        {
+          "date": "2026-11-30",
+          "investors": "N/A",
+          "round": "N/A"
         }
       ]
     },
@@ -3195,6 +3200,18 @@
         }
       ]
     },
+    "Moai Studio": {
+      "count": 1,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "rounds": [
+        {
+          "date": "2026-11-30",
+          "investors": "N/A",
+          "round": "N/A"
+        }
+      ]
+    },
     "Modalku": {
       "count": 1,
       "first_seen": "2026-10-17",
@@ -5213,6 +5230,18 @@
         }
       ]
     },
+    "TulaDB": {
+      "count": 1,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "rounds": [
+        {
+          "date": "2026-11-30",
+          "investors": "N/A",
+          "round": "N/A"
+        }
+      ]
+    },
     "TypeSafe AI": {
       "count": 1,
       "first_seen": "2026-09-16",
@@ -6261,6 +6290,12 @@
       "first_seen": "2026-10-07",
       "last_seen": "2026-10-07"
     },
+    "Cryptanalysis": {
+      "count": 1,
+      "domain": "Cryptography",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
     "Cryptography": {
       "count": 1,
       "domain": "Computer Science",
@@ -6921,6 +6956,12 @@
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
     },
+    "Robot Learning": {
+      "count": 1,
+      "domain": "Robotics",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
     "Robot Safety": {
       "count": 1,
       "domain": "Robotics",
@@ -7224,9 +7265,9 @@
       "pattern_notes": []
     },
     "/": {
-      "count": 118,
+      "count": 121,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-30",
       "pattern_notes": []
     },
     "1982 Ventures": {
@@ -7236,9 +7277,9 @@
       "pattern_notes": []
     },
     "A": {
-      "count": 117,
+      "count": 120,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-30",
       "pattern_notes": []
     },
     "AVP": {
@@ -7566,9 +7607,9 @@
       "pattern_notes": []
     },
     "N": {
-      "count": 121,
+      "count": 124,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-30",
       "pattern_notes": []
     },
     "Notable Capital": {
@@ -8563,6 +8604,12 @@
       "last_seen": "2026-10-24",
       "notes": []
     },
+    "Cryptanalysis": {
+      "count": 1,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "notes": []
+    },
     "Cryptographic Proofs": {
       "count": 1,
       "first_seen": "2026-11-05",
@@ -9151,6 +9198,12 @@
       "last_seen": "2026-10-06",
       "notes": []
     },
+    "Ledger Database": {
+      "count": 1,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "notes": []
+    },
     "Linux Pressure Stall Information (PSI)": {
       "count": 1,
       "first_seen": "2026-06-27",
@@ -9643,6 +9696,12 @@
       "last_seen": "2026-10-09",
       "notes": []
     },
+    "Prediction Market Mechanisms": {
+      "count": 1,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "notes": []
+    },
     "Prediction Markets": {
       "count": 2,
       "first_seen": "2026-06-23",
@@ -9797,6 +9856,12 @@
       "count": 1,
       "first_seen": "2026-06-19",
       "last_seen": "2026-06-19",
+      "notes": []
+    },
+    "Robot Learning": {
+      "count": 1,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
       "notes": []
     },
     "Robotic Parking": {
@@ -10449,6 +10514,12 @@
       "last_seen": "2026-08-07",
       "notes": []
     },
+    "AI Breakthroughs": {
+      "count": 1,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "notes": []
+    },
     "AI Confidence Gap": {
       "count": 92,
       "first_seen": "2026-06-19",
@@ -10627,6 +10698,12 @@
       "count": 1,
       "first_seen": "2026-09-28",
       "last_seen": "2026-09-28",
+      "notes": []
+    },
+    "AI for SMEs": {
+      "count": 1,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
       "notes": []
     },
     "AI for Scientific Discovery": {
@@ -11205,6 +11282,12 @@
       "last_seen": "2026-10-17",
       "notes": []
     },
+    "Fintech Infrastructure": {
+      "count": 1,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "notes": []
+    },
     "Fintech/Payments SEA": {
       "count": 1,
       "first_seen": "2026-10-30",
@@ -11566,9 +11649,9 @@
       "notes": []
     },
     "Prediction Markets": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-10-17",
-      "last_seen": "2026-10-17",
+      "last_seen": "2026-11-30",
       "notes": []
     },
     "Preventative Medicine and Health Tech": {
@@ -11665,6 +11748,12 @@
       "count": 2,
       "first_seen": "2026-08-01",
       "last_seen": "2026-11-04",
+      "notes": []
+    },
+    "Robot Learning": {
+      "count": 1,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
       "notes": []
     },
     "Robotics": {

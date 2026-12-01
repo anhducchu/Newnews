@@ -48,6 +48,18 @@
         }
       ]
     },
+    "ACE.SG": {
+      "count": 1,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "rounds": [
+        {
+          "date": "2026-12-01",
+          "investors": "not applicable",
+          "round": "not applicable"
+        }
+      ]
+    },
     "AIPOCH": {
       "count": 1,
       "first_seen": "2026-09-08",
@@ -1641,6 +1653,18 @@
         }
       ]
     },
+    "EDB": {
+      "count": 1,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "rounds": [
+        {
+          "date": "2026-12-01",
+          "investors": "not applicable",
+          "round": "not applicable"
+        }
+      ]
+    },
     "ETS Connect UK": {
       "count": 1,
       "first_seen": "2026-06-22",
@@ -1728,6 +1752,18 @@
           "date": "2026-10-10",
           "investors": null,
           "round": null
+        }
+      ]
+    },
+    "Enterprise Singapore": {
+      "count": 1,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "rounds": [
+        {
+          "date": "2026-12-01",
+          "investors": "not applicable",
+          "round": "not applicable"
         }
       ]
     },
@@ -2639,6 +2675,18 @@
           "date": "2026-08-30",
           "investors": "",
           "round": ""
+        }
+      ]
+    },
+    "Kalshi": {
+      "count": 1,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "rounds": [
+        {
+          "date": "2026-12-01",
+          "investors": "not applicable",
+          "round": "not applicable"
         }
       ]
     },
@@ -4146,14 +4194,19 @@
       ]
     },
     "Polymarket": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-10-17",
-      "last_seen": "2026-10-17",
+      "last_seen": "2026-12-01",
       "rounds": [
         {
           "date": "2026-10-17",
           "investors": null,
           "round": null
+        },
+        {
+          "date": "2026-12-01",
+          "investors": "not applicable",
+          "round": "not applicable"
         }
       ]
     },
@@ -4489,6 +4542,18 @@
         }
       ]
     },
+    "SG Growth Capital": {
+      "count": 1,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "rounds": [
+        {
+          "date": "2026-12-01",
+          "investors": "not applicable",
+          "round": "not applicable"
+        }
+      ]
+    },
     "SG Link": {
       "count": 1,
       "first_seen": "2026-09-15",
@@ -4498,6 +4563,18 @@
           "date": "2026-09-15",
           "investors": "not specified",
           "round": "Acquisition"
+        }
+      ]
+    },
+    "SGInnovate": {
+      "count": 1,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "rounds": [
+        {
+          "date": "2026-12-01",
+          "investors": "not applicable",
+          "round": "not applicable"
         }
       ]
     },
@@ -4847,6 +4924,18 @@
           "date": "2026-07-26",
           "investors": [],
           "round": "N/A"
+        }
+      ]
+    },
+    "Startup Central Singapore": {
+      "count": 1,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "rounds": [
+        {
+          "date": "2026-12-01",
+          "investors": "not applicable",
+          "round": "not applicable"
         }
       ]
     },
@@ -5990,6 +6079,12 @@
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-24"
     },
+    "AC-DC Distribution Networks": {
+      "count": 1,
+      "domain": "Energy & Grid",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
     "AI Agent Alignment": {
       "count": 1,
       "domain": "AI",
@@ -6368,6 +6463,12 @@
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
     },
+    "Distributed Energy Resources (DERs)": {
+      "count": 1,
+      "domain": "Energy & Grid",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
     "Distribution Network Reconfiguration": {
       "count": 1,
       "domain": "Energy",
@@ -6475,6 +6576,12 @@
       "domain": "semiconductor manufacturing",
       "first_seen": "2026-07-05",
       "last_seen": "2026-07-05"
+    },
+    "Fixed-Time Integral Reinforcement Learning": {
+      "count": 1,
+      "domain": "Robotics / Control Systems",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
     },
     "Formal Software Verification": {
       "count": 1,
@@ -6625,6 +6732,12 @@
       "domain": "High-stress silicon nitride resonators",
       "first_seen": "2026-06-19",
       "last_seen": "2026-06-19"
+    },
+    "Inverse-Optimal Control": {
+      "count": 1,
+      "domain": "Robotics / Control Systems",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
     },
     "Ionic Liquids Transport": {
       "count": 1,
@@ -6811,6 +6924,12 @@
       "domain": "Energy",
       "first_seen": "2026-06-22",
       "last_seen": "2026-06-22"
+    },
+    "Optimal Power Flow (OPF)": {
+      "count": 1,
+      "domain": "Energy & Grid",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
     },
     "Origami Circuit Board": {
       "count": 1,
@@ -7811,9 +7930,9 @@
       "pattern_notes": []
     },
     "a": {
-      "count": 88,
+      "count": 104,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-01",
       "pattern_notes": []
     },
     "a16z": {
@@ -7823,15 +7942,15 @@
       "pattern_notes": []
     },
     "b": {
-      "count": 25,
+      "count": 33,
       "first_seen": "2026-06-22",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-01",
       "pattern_notes": []
     },
     "c": {
-      "count": 67,
+      "count": 75,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-01",
       "pattern_notes": []
     },
     "d": {
@@ -7841,9 +7960,9 @@
       "pattern_notes": []
     },
     "e": {
-      "count": 129,
+      "count": 137,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-01",
       "pattern_notes": []
     },
     "f": {
@@ -7865,9 +7984,9 @@
       "pattern_notes": []
     },
     "i": {
-      "count": 113,
+      "count": 121,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-01",
       "pattern_notes": []
     },
     "k": {
@@ -7877,9 +7996,9 @@
       "pattern_notes": []
     },
     "l": {
-      "count": 58,
+      "count": 74,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-01",
       "pattern_notes": []
     },
     "m": {
@@ -7889,21 +8008,21 @@
       "pattern_notes": []
     },
     "n": {
-      "count": 102,
+      "count": 110,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-01",
       "pattern_notes": []
     },
     "o": {
-      "count": 94,
+      "count": 102,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-01",
       "pattern_notes": []
     },
     "p": {
-      "count": 71,
+      "count": 87,
       "first_seen": "2026-06-22",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-01",
       "pattern_notes": []
     },
     "q": {
@@ -7925,9 +8044,9 @@
       "pattern_notes": []
     },
     "t": {
-      "count": 86,
+      "count": 94,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-01",
       "pattern_notes": []
     },
     "u": {
@@ -8496,6 +8615,12 @@
       "last_seen": "2026-10-29",
       "notes": []
     },
+    "Cardinal Direction Reasoning": {
+      "count": 1,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "notes": []
+    },
     "Causality Theory": {
       "count": 1,
       "first_seen": "2026-07-12",
@@ -8712,6 +8837,12 @@
       "last_seen": "2026-10-17",
       "notes": []
     },
+    "Deep Learning Toolkit": {
+      "count": 1,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "notes": []
+    },
     "DeepGEMM": {
       "count": 1,
       "first_seen": "2026-10-08",
@@ -8848,6 +8979,12 @@
       "count": 1,
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-25",
+      "notes": []
+    },
+    "Fine-tuning": {
+      "count": 1,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
       "notes": []
     },
     "Fintech": {
@@ -9192,6 +9329,12 @@
       "last_seen": "2026-09-21",
       "notes": []
     },
+    "Large Language Models (LLMs)": {
+      "count": 1,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "notes": []
+    },
     "Lean proofs": {
       "count": 1,
       "first_seen": "2026-10-06",
@@ -9492,6 +9635,12 @@
       "last_seen": "2026-07-27",
       "notes": []
     },
+    "Numerically Stable Online Learning": {
+      "count": 1,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "notes": []
+    },
     "OCR": {
       "count": 3,
       "first_seen": "2026-07-02",
@@ -9703,9 +9852,9 @@
       "notes": []
     },
     "Prediction Markets": {
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-06-23",
-      "last_seen": "2026-10-17",
+      "last_seen": "2026-12-01",
       "notes": []
     },
     "Programming Languages": {
@@ -9816,6 +9965,12 @@
       "last_seen": "2026-10-29",
       "notes": []
     },
+    "Radial Basis Function (RBF) Neural Network": {
+      "count": 1,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "notes": []
+    },
     "Real-time Agent Decision Loops": {
       "count": 1,
       "first_seen": "2026-09-30",
@@ -9835,9 +9990,9 @@
       "notes": []
     },
     "Reinforcement Learning": {
-      "count": 8,
+      "count": 9,
       "first_seen": "2026-06-26",
-      "last_seen": "2026-10-28",
+      "last_seen": "2026-12-01",
       "notes": []
     },
     "Reinforcement Learning (RL)": {
@@ -10108,6 +10263,12 @@
       "count": 1,
       "first_seen": "2026-07-22",
       "last_seen": "2026-07-22",
+      "notes": []
+    },
+    "Subliminal Leakage": {
+      "count": 1,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
       "notes": []
     },
     "Supervised Fine-Tuning": {
@@ -10449,9 +10610,9 @@
   },
   "themes": {
     "AI Agent Control": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-07-15",
-      "last_seen": "2026-07-15",
+      "last_seen": "2026-12-01",
       "notes": []
     },
     "AI Agent Security": {
@@ -10545,9 +10706,9 @@
       "notes": []
     },
     "AI Engineering": {
-      "count": 108,
+      "count": 109,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-01",
       "notes": []
     },
     "AI Engineering and Optimization": {
@@ -10671,9 +10832,9 @@
       "notes": []
     },
     "AI Security": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-07-04",
-      "last_seen": "2026-07-04",
+      "last_seen": "2026-12-01",
       "notes": []
     },
     "AI Security Risk": {
@@ -10827,9 +10988,9 @@
       "notes": []
     },
     "Capital Allocation": {
-      "count": 12,
+      "count": 13,
       "first_seen": "2026-06-29",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-12-01",
       "notes": []
     },
     "Capital Allocation / VC Thesis / Moats": {
@@ -11175,9 +11336,9 @@
       "notes": []
     },
     "Edge AI": {
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-10-30",
-      "last_seen": "2026-11-22",
+      "last_seen": "2026-12-01",
       "notes": []
     },
     "Energy & Battery": {
@@ -11337,9 +11498,9 @@
       "notes": []
     },
     "Generative Modeling": {
-      "count": 42,
+      "count": 43,
       "first_seen": "2026-06-26",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-01",
       "notes": []
     },
     "Generative modeling": {
@@ -11612,6 +11773,12 @@
       "last_seen": "2026-10-30",
       "notes": []
     },
+    "Optimal Control": {
+      "count": 1,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "notes": []
+    },
     "Optimal Transport": {
       "count": 4,
       "first_seen": "2026-08-07",
@@ -11805,9 +11972,9 @@
       "notes": []
     },
     "SEA Startup Ecosystem": {
-      "count": 11,
+      "count": 12,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-01",
       "notes": []
     },
     "SEA Startup Ecosystem Accountability": {

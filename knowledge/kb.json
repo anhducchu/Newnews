@@ -379,9 +379,9 @@
       ]
     },
     "Anthropic": {
-      "count": 51,
+      "count": 52,
       "first_seen": "2026-06-22",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-02",
       "rounds": [
         {
           "date": "2026-06-22",
@@ -655,6 +655,11 @@
           "date": "2026-11-30",
           "investors": "N/A",
           "round": "N/A"
+        },
+        {
+          "date": "2026-12-02",
+          "investors": [],
+          "round": "Unknown"
         }
       ]
     },
@@ -3690,9 +3695,9 @@
       ]
     },
     "OpenAI": {
-      "count": 40,
+      "count": 41,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-02",
       "rounds": [
         {
           "date": "2026-06-19",
@@ -3897,6 +3902,11 @@
           "date": "2026-11-25",
           "investors": "N/A",
           "round": "Beta Launch"
+        },
+        {
+          "date": "2026-12-02",
+          "investors": [],
+          "round": "Unknown"
         }
       ]
     },
@@ -6427,6 +6437,12 @@
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-28"
     },
+    "Diamond/GaN p-n Diodes": {
+      "count": 1,
+      "domain": "Advanced Materials / Semiconductor",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
     "Differentiable Composite Approximation Framework": {
       "count": 1,
       "domain": "Autonomous Underwater Vehicle (AUV) maneuvering modeling",
@@ -6474,6 +6490,12 @@
       "domain": "Energy",
       "first_seen": "2026-10-09",
       "last_seen": "2026-10-09"
+    },
+    "Donut-Drift Stabilization": {
+      "count": 1,
+      "domain": "Nonlinear Control / Autonomy",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
     },
     "Dream-1": {
       "count": 1,
@@ -8118,9 +8140,9 @@
       "notes": []
     },
     "AI Agent Control": {
-      "count": 45,
+      "count": 46,
       "first_seen": "2026-06-22",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-12-02",
       "notes": []
     },
     "AI Agentic Coding": {
@@ -8130,9 +8152,9 @@
       "notes": []
     },
     "AI Agents": {
-      "count": 111,
+      "count": 112,
       "first_seen": "2026-06-20",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-02",
       "notes": []
     },
     "AI Benchmarks": {
@@ -9108,9 +9130,9 @@
       "notes": []
     },
     "Generative Modeling": {
-      "count": 77,
+      "count": 78,
       "first_seen": "2026-06-23",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-02",
       "notes": []
     },
     "Generative Modeling (LLMs)": {
@@ -9234,9 +9256,9 @@
       "notes": []
     },
     "LLM": {
-      "count": 98,
+      "count": 99,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-02",
       "notes": []
     },
     "LLM (Codex)": {
@@ -10682,9 +10704,9 @@
       "notes": []
     },
     "AI Confidence Gap": {
-      "count": 92,
+      "count": 93,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-02",
       "notes": []
     },
     "AI Cost Optimization": {
@@ -10706,9 +10728,9 @@
       "notes": []
     },
     "AI Engineering": {
-      "count": 109,
+      "count": 110,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "notes": []
     },
     "AI Engineering and Optimization": {
@@ -10922,9 +10944,9 @@
       "notes": []
     },
     "Agentic Infrastructure": {
-      "count": 115,
+      "count": 116,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-02",
       "notes": []
     },
     "Agritech": {
@@ -11024,9 +11046,9 @@
       "notes": []
     },
     "Capital Structural Dependency": {
-      "count": 97,
+      "count": 98,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-12-02",
       "notes": []
     },
     "Capital allocation": {

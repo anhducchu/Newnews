@@ -379,9 +379,9 @@
       ]
     },
     "Anthropic": {
-      "count": 52,
+      "count": 53,
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-05",
       "rounds": [
         {
           "date": "2026-06-22",
@@ -660,6 +660,11 @@
           "date": "2026-12-02",
           "investors": [],
           "round": "Unknown"
+        },
+        {
+          "date": "2026-12-05",
+          "investors": [],
+          "round": "IPO"
         }
       ]
     },
@@ -3695,9 +3700,9 @@
       ]
     },
     "OpenAI": {
-      "count": 41,
+      "count": 42,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-05",
       "rounds": [
         {
           "date": "2026-06-19",
@@ -3907,6 +3912,11 @@
           "date": "2026-12-02",
           "investors": [],
           "round": "Unknown"
+        },
+        {
+          "date": "2026-12-05",
+          "investors": [],
+          "round": "unreleased"
         }
       ]
     },
@@ -6839,6 +6849,12 @@
       "first_seen": "2026-10-09",
       "last_seen": "2026-10-09"
     },
+    "Magic Machine": {
+      "count": 1,
+      "domain": "Autonomous Research",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05"
+    },
     "Magnetic Imager": {
       "count": 1,
       "domain": "Robotics/Sensor Stack",
@@ -6928,6 +6944,12 @@
       "domain": "Health Tech, Sensors",
       "first_seen": "2026-10-04",
       "last_seen": "2026-10-04"
+    },
+    "NeuroGit-GFN": {
+      "count": 1,
+      "domain": "Model Optimization",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05"
     },
     "Novel Enzyme System Discovery": {
       "count": 1,
@@ -8152,9 +8174,9 @@
       "notes": []
     },
     "AI Agents": {
-      "count": 112,
+      "count": 113,
       "first_seen": "2026-06-20",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-05",
       "notes": []
     },
     "AI Benchmarks": {
@@ -9130,9 +9152,9 @@
       "notes": []
     },
     "Generative Modeling": {
-      "count": 78,
+      "count": 79,
       "first_seen": "2026-06-23",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-05",
       "notes": []
     },
     "Generative Modeling (LLMs)": {
@@ -9256,9 +9278,9 @@
       "notes": []
     },
     "LLM": {
-      "count": 99,
+      "count": 100,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-05",
       "notes": []
     },
     "LLM (Codex)": {
@@ -10686,9 +10708,9 @@
       "notes": []
     },
     "AI Application Layer": {
-      "count": 122,
+      "count": 123,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-05",
       "notes": []
     },
     "AI Benchmarking": {
@@ -10728,9 +10750,9 @@
       "notes": []
     },
     "AI Engineering": {
-      "count": 110,
+      "count": 111,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-05",
       "notes": []
     },
     "AI Engineering and Optimization": {
@@ -10944,9 +10966,9 @@
       "notes": []
     },
     "Agentic Infrastructure": {
-      "count": 116,
+      "count": 117,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-05",
       "notes": []
     },
     "Agritech": {

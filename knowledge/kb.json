@@ -6999,6 +6999,12 @@
       "first_seen": "2026-07-10",
       "last_seen": "2026-07-10"
     },
+    "Photonic Reservoir Compressor": {
+      "count": 1,
+      "domain": "Hardware/Optics",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
+    },
     "Physical AI": {
       "count": 1,
       "domain": "AI",
@@ -7010,6 +7016,12 @@
       "domain": "Advanced Materials",
       "first_seen": "2026-07-17",
       "last_seen": "2026-07-17"
+    },
+    "Pqkit": {
+      "count": 1,
+      "domain": "Cybersecurity",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06"
     },
     "Product Lifecycle Management (PLM)": {
       "count": 1,
@@ -8174,9 +8186,9 @@
       "notes": []
     },
     "AI Agents": {
-      "count": 113,
+      "count": 114,
       "first_seen": "2026-06-20",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "notes": []
     },
     "AI Benchmarks": {
@@ -9152,9 +9164,9 @@
       "notes": []
     },
     "Generative Modeling": {
-      "count": 79,
+      "count": 80,
       "first_seen": "2026-06-23",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "notes": []
     },
     "Generative Modeling (LLMs)": {
@@ -9878,9 +9890,9 @@
       "notes": []
     },
     "Post-Quantum Cryptography": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-07-17",
-      "last_seen": "2026-07-17",
+      "last_seen": "2026-12-06",
       "notes": []
     },
     "Post-Quantum Encryption": {
@@ -10007,6 +10019,12 @@
       "count": 1,
       "first_seen": "2026-10-29",
       "last_seen": "2026-10-29",
+      "notes": []
+    },
+    "RLVR": {
+      "count": 1,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
       "notes": []
     },
     "Radial Basis Function (RBF) Neural Network": {
@@ -10750,9 +10768,9 @@
       "notes": []
     },
     "AI Engineering": {
-      "count": 111,
+      "count": 112,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "notes": []
     },
     "AI Engineering and Optimization": {
@@ -10966,9 +10984,9 @@
       "notes": []
     },
     "Agentic Infrastructure": {
-      "count": 117,
+      "count": 118,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "notes": []
     },
     "Agritech": {
@@ -11583,6 +11601,12 @@
       "last_seen": "2026-10-18",
       "notes": []
     },
+    "Hardware Optimization": {
+      "count": 1,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "notes": []
+    },
     "Hardware/Energy Efficiency": {
       "count": 1,
       "first_seen": "2026-06-29",
@@ -11923,6 +11947,12 @@
       "count": 1,
       "first_seen": "2026-07-11",
       "last_seen": "2026-07-11",
+      "notes": []
+    },
+    "Quantum Security": {
+      "count": 1,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
       "notes": []
     },
     "Quantum-enhanced Distributed Training": {

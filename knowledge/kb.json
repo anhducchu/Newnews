@@ -379,9 +379,9 @@
       ]
     },
     "Anthropic": {
-      "count": 53,
+      "count": 54,
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-10",
       "rounds": [
         {
           "date": "2026-06-22",
@@ -665,6 +665,11 @@
           "date": "2026-12-05",
           "investors": [],
           "round": "IPO"
+        },
+        {
+          "date": "2026-12-10",
+          "investors": [],
+          "round": "unknown"
         }
       ]
     },
@@ -3712,9 +3717,9 @@
       ]
     },
     "OpenAI": {
-      "count": 42,
+      "count": 43,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-10",
       "rounds": [
         {
           "date": "2026-06-19",
@@ -3929,6 +3934,11 @@
           "date": "2026-12-05",
           "investors": [],
           "round": "unreleased"
+        },
+        {
+          "date": "2026-12-10",
+          "investors": [],
+          "round": "unknown"
         }
       ]
     },
@@ -5582,6 +5592,20 @@
         }
       ]
     },
+    "Votee AI": {
+      "count": 1,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "rounds": [
+        {
+          "date": "2026-12-10",
+          "investors": [
+            "AI Singapore"
+          ],
+          "round": "MoU"
+        }
+      ]
+    },
     "Waymo": {
       "count": 1,
       "first_seen": "2026-11-27",
@@ -6362,6 +6386,12 @@
       "first_seen": "2026-08-24",
       "last_seen": "2026-08-24"
     },
+    "Capacity Expansion Models": {
+      "count": 1,
+      "domain": "Energy Storage",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
     "CellularFlow": {
       "count": 1,
       "domain": "AI Model Optimization/LLM Architecture",
@@ -6896,6 +6926,12 @@
       "first_seen": "2026-08-03",
       "last_seen": "2026-08-03"
     },
+    "Metal-Polymer Interfaces": {
+      "count": 1,
+      "domain": "Advanced Materials",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
     "Microduck RL": {
       "count": 1,
       "domain": "Robotics",
@@ -7328,6 +7364,12 @@
       "first_seen": "2026-11-26",
       "last_seen": "2026-11-26"
     },
+    "Time-Domain CAM": {
+      "count": 1,
+      "domain": "Hardware Acceleration",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
     "Triangulene-based Superatomic Graphene": {
       "count": 1,
       "domain": "materials science",
@@ -7357,6 +7399,12 @@
       "domain": "Human-Computer Interaction/Design",
       "first_seen": "2026-09-28",
       "last_seen": "2026-09-28"
+    },
+    "UniCMO": {
+      "count": 1,
+      "domain": "AI Model Optimization",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10"
     },
     "Unified Memory": {
       "count": 1,
@@ -7484,6 +7532,12 @@
       "count": 120,
       "first_seen": "2026-06-19",
       "last_seen": "2026-11-30",
+      "pattern_notes": []
+    },
+    "AI Singapore": {
+      "count": 1,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
       "pattern_notes": []
     },
     "AVP": {
@@ -8203,9 +8257,9 @@
       "notes": []
     },
     "AI Agent Control": {
-      "count": 46,
+      "count": 47,
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-10",
       "notes": []
     },
     "AI Agentic Coding": {
@@ -8215,9 +8269,9 @@
       "notes": []
     },
     "AI Agents": {
-      "count": 116,
+      "count": 117,
       "first_seen": "2026-06-20",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "notes": []
     },
     "AI Benchmarks": {
@@ -8377,9 +8431,9 @@
       "notes": []
     },
     "AI Workflow": {
-      "count": 83,
+      "count": 84,
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "notes": []
     },
     "AI Workflow Integration": {
@@ -9205,9 +9259,9 @@
       "notes": []
     },
     "Generative Modeling": {
-      "count": 82,
+      "count": 83,
       "first_seen": "2026-06-23",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "notes": []
     },
     "Generative Modeling (LLMs)": {
@@ -9331,9 +9385,9 @@
       "notes": []
     },
     "LLM": {
-      "count": 101,
+      "count": 102,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "notes": []
     },
     "LLM (Codex)": {
@@ -10767,9 +10821,9 @@
       "notes": []
     },
     "AI Application Layer": {
-      "count": 124,
+      "count": 125,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "notes": []
     },
     "AI Benchmarking": {
@@ -10785,9 +10839,9 @@
       "notes": []
     },
     "AI Confidence Gap": {
-      "count": 94,
+      "count": 95,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
       "notes": []
     },
     "AI Cost Optimization": {
@@ -10809,9 +10863,9 @@
       "notes": []
     },
     "AI Engineering": {
-      "count": 113,
+      "count": 114,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "notes": []
     },
     "AI Engineering and Optimization": {
@@ -11025,9 +11079,9 @@
       "notes": []
     },
     "Agentic Infrastructure": {
-      "count": 119,
+      "count": 120,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "notes": []
     },
     "Agritech": {
@@ -11127,9 +11181,9 @@
       "notes": []
     },
     "Capital Structural Dependency": {
-      "count": 100,
+      "count": 101,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "notes": []
     },
     "Capital allocation": {

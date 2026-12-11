@@ -4680,6 +4680,18 @@
         }
       ]
     },
+    "Sea": {
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "rounds": [
+        {
+          "date": "2026-12-11",
+          "investors": [],
+          "round": "Infrastructure Expansion"
+        }
+      ]
+    },
     "Sea Limited": {
       "count": 1,
       "first_seen": "2026-10-22",
@@ -6920,6 +6932,12 @@
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
     },
+    "MatterGen2": {
+      "count": 1,
+      "domain": "Advanced Materials / Generative Modeling",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
+    },
     "Medical Information System (MIS-I)": {
       "count": 1,
       "domain": "Healthcare IT",
@@ -6943,6 +6961,12 @@
       "domain": "materials science",
       "first_seen": "2026-06-19",
       "last_seen": "2026-06-19"
+    },
+    "Model-Based RL Hybrid Transitions": {
+      "count": 1,
+      "domain": "Robotics / Autonomy Stack",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
     },
     "Modos E-Paper": {
       "count": 1,
@@ -8514,6 +8538,12 @@
       "last_seen": "2026-10-16",
       "notes": []
     },
+    "AI-powered Kaplan-Meier": {
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "notes": []
+    },
     "API": {
       "count": 1,
       "first_seen": "2026-08-16",
@@ -8590,6 +8620,12 @@
       "count": 1,
       "first_seen": "2026-06-19",
       "last_seen": "2026-06-19",
+      "notes": []
+    },
+    "Algebraic Velocity Fields": {
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
       "notes": []
     },
     "Analog IC Design": {
@@ -8752,6 +8788,12 @@
       "count": 1,
       "first_seen": "2026-10-29",
       "last_seen": "2026-10-29",
+      "notes": []
+    },
+    "COMPASS Shared Autonomy": {
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
       "notes": []
     },
     "Cardinal Direction Reasoning": {
@@ -9618,6 +9660,12 @@
       "last_seen": "2026-06-19",
       "notes": []
     },
+    "MatterGen2": {
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "notes": []
+    },
     "Mechanistic Interpretability": {
       "count": 1,
       "first_seen": "2026-07-12",
@@ -9688,6 +9736,12 @@
       "count": 1,
       "first_seen": "2026-09-30",
       "last_seen": "2026-09-30",
+      "notes": []
+    },
+    "MuJoCo MJX Hybrid Transitions": {
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
       "notes": []
     },
     "Multi-Agent Systems": {
@@ -11079,9 +11133,9 @@
       "notes": []
     },
     "Agentic Infrastructure": {
-      "count": 120,
+      "count": 121,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "notes": []
     },
     "Agritech": {
@@ -11181,9 +11235,9 @@
       "notes": []
     },
     "Capital Structural Dependency": {
-      "count": 101,
+      "count": 102,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "notes": []
     },
     "Capital allocation": {
@@ -11385,9 +11439,9 @@
       "notes": []
     },
     "Diffusion Models": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "notes": []
     },
     "Digital Signal Processing": {
@@ -11661,9 +11715,9 @@
       "notes": []
     },
     "Generative Modeling": {
-      "count": 43,
+      "count": 44,
       "first_seen": "2026-06-26",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-11",
       "notes": []
     },
     "Generative modeling": {
@@ -12132,6 +12186,12 @@
       "count": 10,
       "first_seen": "2026-06-29",
       "last_seen": "2026-11-04",
+      "notes": []
+    },
+    "SEA Fintech & Infrastructure": {
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
       "notes": []
     },
     "SEA Fintech & Startup Ecosystem": {

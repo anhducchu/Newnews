@@ -2283,6 +2283,20 @@
         }
       ]
     },
+    "Green Village Electricity": {
+      "count": 1,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "rounds": [
+        {
+          "date": "2026-12-12",
+          "investors": [
+            "IEEE Smart Village"
+          ],
+          "round": "Seed to Growth"
+        }
+      ]
+    },
     "Groq": {
       "count": 1,
       "first_seen": "2026-10-28",
@@ -3243,6 +3257,18 @@
             "Lightspeed (in talks)"
           ],
           "round": "$200M"
+        }
+      ]
+    },
+    "MiniMax": {
+      "count": 1,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "rounds": [
+        {
+          "date": "2026-12-12",
+          "investors": [],
+          "round": "Open Source Release"
         }
       ]
     },
@@ -6806,6 +6832,12 @@
       "first_seen": "2026-08-11",
       "last_seen": "2026-08-11"
     },
+    "IEEE Smart Village": {
+      "count": 1,
+      "domain": "Energy Storage & Grid",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12"
+    },
     "IEEE digital infrastructure": {
       "count": 1,
       "domain": "AI Engineering/AI Model Optimization",
@@ -7798,6 +7830,12 @@
       "last_seen": "2026-10-20",
       "pattern_notes": []
     },
+    "IEEE Smart Village": {
+      "count": 1,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "pattern_notes": []
+    },
     "Iconiq": {
       "count": 1,
       "first_seen": "2026-08-21",
@@ -8293,9 +8331,9 @@
       "notes": []
     },
     "AI Agents": {
-      "count": 117,
+      "count": 118,
       "first_seen": "2026-06-20",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "notes": []
     },
     "AI Benchmarks": {
@@ -8587,9 +8625,9 @@
       "notes": []
     },
     "Agentic Coding": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-11-05",
-      "last_seen": "2026-11-05",
+      "last_seen": "2026-12-12",
       "notes": []
     },
     "Agentic Orchestration": {
@@ -9676,6 +9714,12 @@
       "count": 1,
       "first_seen": "2026-06-20",
       "last_seen": "2026-06-20",
+      "notes": []
+    },
+    "Minigrid Energy": {
+      "count": 1,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
       "notes": []
     },
     "Missing Not At Random (MNAR) Mechanisms": {
@@ -10875,9 +10919,9 @@
       "notes": []
     },
     "AI Application Layer": {
-      "count": 125,
+      "count": 126,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "notes": []
     },
     "AI Benchmarking": {
@@ -11133,9 +11177,9 @@
       "notes": []
     },
     "Agentic Infrastructure": {
-      "count": 121,
+      "count": 122,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "notes": []
     },
     "Agritech": {
@@ -11601,9 +11645,9 @@
       "notes": []
     },
     "Energy Storage": {
-      "count": 5,
+      "count": 6,
       "first_seen": "2026-07-25",
-      "last_seen": "2026-10-27",
+      "last_seen": "2026-12-12",
       "notes": []
     },
     "Energy Storage / Quantum Tech": {

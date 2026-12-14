@@ -2743,6 +2743,18 @@
         }
       ]
     },
+    "KeygraphHQ": {
+      "count": 1,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "rounds": [
+        {
+          "date": "2026-12-14",
+          "investors": [],
+          "round": "Open Source"
+        }
+      ]
+    },
     "Kibble": {
       "count": 1,
       "first_seen": "2026-09-14",
@@ -4287,6 +4299,18 @@
           "date": "2026-10-06",
           "investors": null,
           "round": null
+        }
+      ]
+    },
+    "PraisonAI": {
+      "count": 1,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "rounds": [
+        {
+          "date": "2026-12-14",
+          "investors": [],
+          "round": "Open Source"
         }
       ]
     },
@@ -8331,9 +8355,9 @@
       "notes": []
     },
     "AI Agents": {
-      "count": 118,
+      "count": 119,
       "first_seen": "2026-06-20",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-14",
       "notes": []
     },
     "AI Benchmarks": {
@@ -8736,6 +8760,12 @@
       "count": 1,
       "first_seen": "2026-06-19",
       "last_seen": "2026-06-19",
+      "notes": []
+    },
+    "BitTorrent Infohash": {
+      "count": 1,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "notes": []
     },
     "Block-diffusion language models": {
@@ -9339,9 +9369,9 @@
       "notes": []
     },
     "Generative Modeling": {
-      "count": 83,
+      "count": 84,
       "first_seen": "2026-06-23",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-14",
       "notes": []
     },
     "Generative Modeling (LLMs)": {
@@ -10937,9 +10967,9 @@
       "notes": []
     },
     "AI Confidence Gap": {
-      "count": 95,
+      "count": 96,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-14",
       "notes": []
     },
     "AI Cost Optimization": {
@@ -11177,9 +11207,9 @@
       "notes": []
     },
     "Agentic Infrastructure": {
-      "count": 122,
+      "count": 123,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-14",
       "notes": []
     },
     "Agritech": {
@@ -11279,9 +11309,9 @@
       "notes": []
     },
     "Capital Structural Dependency": {
-      "count": 102,
+      "count": 103,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-14",
       "notes": []
     },
     "Capital allocation": {

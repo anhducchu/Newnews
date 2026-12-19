@@ -1758,6 +1758,18 @@
         }
       ]
     },
+    "Endurance Energy": {
+      "count": 1,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "rounds": [
+        {
+          "date": "2026-12-19",
+          "investors": [],
+          "round": "Not specified"
+        }
+      ]
+    },
     "Engine": {
       "count": 1,
       "first_seen": "2026-10-10",
@@ -2931,6 +2943,20 @@
             "GFT Ventures"
           ],
           "round": "Series A"
+        }
+      ]
+    },
+    "LionsBot": {
+      "count": 1,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "rounds": [
+        {
+          "date": "2026-12-19",
+          "investors": [
+            "Freudenberg Group"
+          ],
+          "round": "Series B2"
         }
       ]
     },
@@ -7329,6 +7355,12 @@
       "first_seen": "2026-07-17",
       "last_seen": "2026-07-17"
     },
+    "Robotics Autonomy Stack": {
+      "count": 1,
+      "domain": "Robotics",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
     "Robotics for GPS-denied environments": {
       "count": 1,
       "domain": "Robotics",
@@ -7520,6 +7552,12 @@
       "domain": "Human-Computer Interaction/Design",
       "first_seen": "2026-09-28",
       "last_seen": "2026-09-28"
+    },
+    "Underwater Geothermal Energy": {
+      "count": 1,
+      "domain": "Energy Storage & Power Grids",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     },
     "UniCMO": {
       "count": 1,
@@ -7821,6 +7859,12 @@
       "count": 1,
       "first_seen": "2026-07-22",
       "last_seen": "2026-07-22",
+      "pattern_notes": []
+    },
+    "Freudenberg Group": {
+      "count": 1,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
       "pattern_notes": []
     },
     "G": {
@@ -8402,9 +8446,9 @@
       "notes": []
     },
     "AI Agents": {
-      "count": 120,
+      "count": 121,
       "first_seen": "2026-06-20",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "notes": []
     },
     "AI Benchmarks": {
@@ -8959,6 +9003,12 @@
       "last_seen": "2026-07-17",
       "notes": []
     },
+    "Coding Agents": {
+      "count": 1,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "notes": []
+    },
     "Cold-start Latency Optimization": {
       "count": 1,
       "first_seen": "2026-09-30",
@@ -8993,6 +9043,12 @@
       "count": 1,
       "first_seen": "2026-10-05",
       "last_seen": "2026-10-05",
+      "notes": []
+    },
+    "Container Security": {
+      "count": 1,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
       "notes": []
     },
     "Content Commerce": {
@@ -9071,6 +9127,12 @@
       "count": 1,
       "first_seen": "2026-10-11",
       "last_seen": "2026-10-11",
+      "notes": []
+    },
+    "Data Scraping & Offline Catalogs": {
+      "count": 1,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
       "notes": []
     },
     "Data Scraping/Access": {
@@ -11349,6 +11411,12 @@
       "last_seen": "2026-10-23",
       "notes": []
     },
+    "Capital Allocation Efficiency": {
+      "count": 1,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "notes": []
+    },
     "Capital Allocation Risks": {
       "count": 1,
       "first_seen": "2026-11-04",
@@ -11605,6 +11673,12 @@
       "count": 5,
       "first_seen": "2026-06-28",
       "last_seen": "2026-10-19",
+      "notes": []
+    },
+    "Distribution Automation": {
+      "count": 1,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
       "notes": []
     },
     "E-commerce": {
@@ -11913,6 +11987,12 @@
       "last_seen": "2026-07-11",
       "notes": []
     },
+    "Infrastructure Autonomy": {
+      "count": 1,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "notes": []
+    },
     "Integrated Business Platforms": {
       "count": 1,
       "first_seen": "2026-10-04",
@@ -12157,6 +12237,12 @@
       "count": 1,
       "first_seen": "2026-06-19",
       "last_seen": "2026-06-19",
+      "notes": []
+    },
+    "Physical AI": {
+      "count": 1,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
       "notes": []
     },
     "Physical Infrastructure Control": {

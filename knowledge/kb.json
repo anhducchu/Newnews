@@ -379,9 +379,9 @@
       ]
     },
     "Anthropic": {
-      "count": 55,
+      "count": 56,
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "rounds": [
         {
           "date": "2026-06-22",
@@ -675,6 +675,14 @@
           "date": "2026-12-20",
           "investors": [],
           "round": "Unknown"
+        },
+        {
+          "date": "2026-12-22",
+          "investors": [
+            "OpenAI",
+            "Google"
+          ],
+          "round": "frontier_lab"
         }
       ]
     },
@@ -1049,6 +1057,20 @@
           "date": "2026-06-22",
           "investors": "N/A",
           "round": "N/A"
+        }
+      ]
+    },
+    "CXMT": {
+      "count": 1,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "rounds": [
+        {
+          "date": "2026-12-22",
+          "investors": [
+            "Xiaomi"
+          ],
+          "round": "growth"
         }
       ]
     },
@@ -5879,6 +5901,18 @@
         }
       ]
     },
+    "YMTC": {
+      "count": 1,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "rounds": [
+        {
+          "date": "2026-12-22",
+          "investors": [],
+          "round": "growth"
+        }
+      ]
+    },
     "Yosemite": {
       "count": 1,
       "first_seen": "2026-07-12",
@@ -6553,6 +6587,12 @@
       "first_seen": "2026-08-24",
       "last_seen": "2026-08-24"
     },
+    "CXMT & YMTC Memory Chips": {
+      "count": 1,
+      "domain": "Semiconductor / Memory",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
     "Capacity Expansion Models": {
       "count": 1,
       "domain": "Energy Storage",
@@ -6846,6 +6886,12 @@
       "domain": "Autonomy Stack",
       "first_seen": "2026-09-08",
       "last_seen": "2026-09-08"
+    },
+    "Fully Implantable Cochlear Implants": {
+      "count": 1,
+      "domain": "Medical Bio-implants",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
     },
     "Fusion Power": {
       "count": 1,
@@ -7948,9 +7994,9 @@
       "pattern_notes": []
     },
     "Google": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-10-10",
-      "last_seen": "2026-10-10",
+      "last_seen": "2026-12-22",
       "pattern_notes": []
     },
     "Grab": {
@@ -8116,9 +8162,9 @@
       "pattern_notes": []
     },
     "OpenAI": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-08-12",
-      "last_seen": "2026-08-12",
+      "last_seen": "2026-12-22",
       "pattern_notes": []
     },
     "OpenRouter": {
@@ -8263,6 +8309,12 @@
       "count": 1,
       "first_seen": "2026-10-20",
       "last_seen": "2026-10-20",
+      "pattern_notes": []
+    },
+    "Xiaomi": {
+      "count": 1,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
       "pattern_notes": []
     },
     "Xora": {
@@ -8459,6 +8511,12 @@
       "last_seen": "2026-10-14",
       "notes": []
     },
+    "3D Parametric Human Models": {
+      "count": 1,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "notes": []
+    },
     "3D Printing": {
       "count": 1,
       "first_seen": "2026-10-29",
@@ -8487,6 +8545,12 @@
       "count": 47,
       "first_seen": "2026-06-22",
       "last_seen": "2026-12-10",
+      "notes": []
+    },
+    "AI Agent Traces": {
+      "count": 1,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
       "notes": []
     },
     "AI Agentic Coding": {
@@ -9755,6 +9819,12 @@
       "last_seen": "2026-07-31",
       "notes": []
     },
+    "LPDDR6 DRAM": {
+      "count": 1,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "notes": []
+    },
     "Language Models (LLM)": {
       "count": 1,
       "first_seen": "2026-11-21",
@@ -10437,6 +10507,12 @@
       "count": 1,
       "first_seen": "2026-09-30",
       "last_seen": "2026-09-30",
+      "notes": []
+    },
+    "Recursive Agent Harness": {
+      "count": 1,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
       "notes": []
     },
     "Recursive Language Models": {
@@ -11191,6 +11267,12 @@
       "last_seen": "2026-08-07",
       "notes": []
     },
+    "AI Inference Cost Optimization": {
+      "count": 1,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "notes": []
+    },
     "AI Inference Optimization": {
       "count": 1,
       "first_seen": "2026-07-20",
@@ -11279,6 +11361,12 @@
       "count": 1,
       "first_seen": "2026-08-07",
       "last_seen": "2026-08-07",
+      "notes": []
+    },
+    "AI Regulation and Cryptography": {
+      "count": 1,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
       "notes": []
     },
     "AI Risk Management": {
@@ -11485,6 +11573,12 @@
       "last_seen": "2026-11-23",
       "notes": []
     },
+    "Capital Allocation in AI Stack": {
+      "count": 1,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "notes": []
+    },
     "Capital Allocation in SEA": {
       "count": 1,
       "first_seen": "2026-07-08",
@@ -11669,6 +11763,12 @@
       "count": 1,
       "first_seen": "2026-11-26",
       "last_seen": "2026-11-26",
+      "notes": []
+    },
+    "Deep Tech Memory and Bio-implants": {
+      "count": 1,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
       "notes": []
     },
     "Deep Tech Safety": {
@@ -12245,6 +12345,12 @@
       "count": 1,
       "first_seen": "2026-08-31",
       "last_seen": "2026-08-31",
+      "notes": []
+    },
+    "Open Source Agent Data Sharing": {
+      "count": 1,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
       "notes": []
     },
     "Open Source Tools": {

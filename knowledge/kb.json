@@ -840,6 +840,18 @@
         }
       ]
     },
+    "Baseten": {
+      "count": 1,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "rounds": [
+        {
+          "date": "2026-12-24",
+          "investors": [],
+          "round": "Growth"
+        }
+      ]
+    },
     "Basis Set Ventures": {
       "count": 1,
       "first_seen": "2026-06-23",
@@ -3623,9 +3635,9 @@
       ]
     },
     "NVIDIA": {
-      "count": 8,
+      "count": 9,
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "rounds": [
         {
           "date": "2026-06-22",
@@ -3666,6 +3678,11 @@
           "date": "2026-12-23",
           "investors": [],
           "round": "Open Source"
+        },
+        {
+          "date": "2026-12-24",
+          "investors": [],
+          "round": "Public"
         }
       ]
     },
@@ -6526,6 +6543,12 @@
       "first_seen": "2026-08-14",
       "last_seen": "2026-08-14"
     },
+    "Antimonene Polymorphs": {
+      "count": 1,
+      "domain": "Advanced Materials",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
     "Artificial Intelligence": {
       "count": 1,
       "domain": "General AI History",
@@ -6861,6 +6884,12 @@
       "domain": "Automotive",
       "first_seen": "2026-07-08",
       "last_seen": "2026-11-03"
+    },
+    "Electromagnetic Soil Sensing": {
+      "count": 1,
+      "domain": "Precision Agriculture",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     },
     "Energy Grid Management": {
       "count": 1,
@@ -9200,6 +9229,12 @@
       "last_seen": "2026-10-20",
       "notes": []
     },
+    "Computer-Use Agents": {
+      "count": 1,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "notes": []
+    },
     "Conformal Prediction": {
       "count": 1,
       "first_seen": "2026-06-19",
@@ -9351,9 +9386,9 @@
       "notes": []
     },
     "Decision Models": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-09-29",
-      "last_seen": "2026-09-29",
+      "last_seen": "2026-12-24",
       "notes": []
     },
     "Decision-Focused Fine-Tuning": {
@@ -10076,6 +10111,12 @@
       "last_seen": "2026-06-19",
       "notes": []
     },
+    "Mixed-Integer Solvers": {
+      "count": 1,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "notes": []
+    },
     "Mixture-of-Experts transformer": {
       "count": 1,
       "first_seen": "2026-07-15",
@@ -10605,9 +10646,9 @@
       "notes": []
     },
     "Reinforcement Learning": {
-      "count": 9,
+      "count": 10,
       "first_seen": "2026-06-26",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-24",
       "notes": []
     },
     "Reinforcement Learning (RL)": {
@@ -11549,9 +11590,9 @@
       "notes": []
     },
     "Agentic Infrastructure": {
-      "count": 128,
+      "count": 129,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "notes": []
     },
     "Agritech": {
@@ -12166,6 +12207,12 @@
       "last_seen": "2026-09-04",
       "notes": []
     },
+    "Geographic Expansion": {
+      "count": 1,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "notes": []
+    },
     "Geopolitical Impact on Tech Supply Chain": {
       "count": 1,
       "first_seen": "2026-11-28",
@@ -12212,6 +12259,12 @@
       "count": 1,
       "first_seen": "2026-07-11",
       "last_seen": "2026-07-11",
+      "notes": []
+    },
+    "Inference Engineering": {
+      "count": 1,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
       "notes": []
     },
     "Infrastructure Autonomy": {
@@ -12842,6 +12895,12 @@
       "count": 1,
       "first_seen": "2026-08-07",
       "last_seen": "2026-08-07",
+      "notes": []
+    },
+    "Uncertainty Management": {
+      "count": 1,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
       "notes": []
     },
     "Uncertainty Quantification": {

@@ -3807,9 +3807,9 @@
       ]
     },
     "Nvidia": {
-      "count": 5,
+      "count": 6,
       "first_seen": "2026-07-11",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-12-25",
       "rounds": [
         {
           "date": "2026-07-11",
@@ -3835,6 +3835,11 @@
           "date": "2026-11-28",
           "investors": "N/A",
           "round": "Regulatory/Supply Chain"
+        },
+        {
+          "date": "2026-12-25",
+          "investors": [],
+          "round": "Public"
         }
       ]
     },
@@ -3902,9 +3907,9 @@
       ]
     },
     "OpenAI": {
-      "count": 43,
+      "count": 44,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-25",
       "rounds": [
         {
           "date": "2026-06-19",
@@ -4124,6 +4129,11 @@
           "date": "2026-12-10",
           "investors": [],
           "round": "unknown"
+        },
+        {
+          "date": "2026-12-25",
+          "investors": [],
+          "round": "Private"
         }
       ]
     },
@@ -6651,6 +6661,12 @@
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-10"
     },
+    "Carbon Nanotube Transistors": {
+      "count": 1,
+      "domain": "Advanced Materials",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25"
+    },
     "CellularFlow": {
       "count": 1,
       "domain": "AI Model Optimization/LLM Architecture",
@@ -7761,6 +7777,12 @@
       "first_seen": "2026-07-06",
       "last_seen": "2026-07-06"
     },
+    "Wheeled Humanoid Robots": {
+      "count": 1,
+      "domain": "Robotics",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25"
+    },
     "Why R&D Waste Persists Despite Widespread AI Adoption": {
       "count": 1,
       "domain": "AI Engineering / R&D Optimization",
@@ -8642,9 +8664,9 @@
       "notes": []
     },
     "AI Agents": {
-      "count": 123,
+      "count": 124,
       "first_seen": "2026-06-20",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-25",
       "notes": []
     },
     "AI Benchmarks": {
@@ -9698,9 +9720,9 @@
       "notes": []
     },
     "Generative Modeling": {
-      "count": 87,
+      "count": 88,
       "first_seen": "2026-06-23",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-25",
       "notes": []
     },
     "Generative Modeling (LLMs)": {
@@ -9836,9 +9858,9 @@
       "notes": []
     },
     "LLM": {
-      "count": 104,
+      "count": 105,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-25",
       "notes": []
     },
     "LLM (Codex)": {
@@ -11320,9 +11342,9 @@
       "notes": []
     },
     "AI Application Layer": {
-      "count": 129,
+      "count": 130,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-25",
       "notes": []
     },
     "AI Benchmarking": {
@@ -11362,9 +11384,9 @@
       "notes": []
     },
     "AI Engineering": {
-      "count": 117,
+      "count": 118,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
       "notes": []
     },
     "AI Engineering and Optimization": {
@@ -11590,9 +11612,9 @@
       "notes": []
     },
     "Agentic Infrastructure": {
-      "count": 129,
+      "count": 130,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "notes": []
     },
     "Agritech": {

@@ -231,9 +231,9 @@
       ]
     },
     "Alibaba": {
-      "count": 5,
+      "count": 6,
       "first_seen": "2026-07-07",
-      "last_seen": "2026-10-26",
+      "last_seen": "2026-12-27",
       "rounds": [
         {
           "date": "2026-07-07",
@@ -259,6 +259,11 @@
           "date": "2026-10-26",
           "investors": [],
           "round": null
+        },
+        {
+          "date": "2026-12-27",
+          "investors": [],
+          "round": "Open-weight"
         }
       ]
     },
@@ -3362,9 +3367,9 @@
       ]
     },
     "Microsoft": {
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-06-24",
-      "last_seen": "2026-10-14",
+      "last_seen": "2026-12-27",
       "rounds": [
         {
           "date": "2026-06-24",
@@ -3385,6 +3390,11 @@
           "date": "2026-10-14",
           "investors": "N/A",
           "round": "N/A"
+        },
+        {
+          "date": "2026-12-27",
+          "investors": [],
+          "round": "Open-weight"
         }
       ]
     },
@@ -6450,10 +6460,10 @@
       "last_seen": "2026-10-10"
     },
     "AI Model Optimization": {
-      "count": 26,
-      "domain": "AI Safety & Alignment",
+      "count": 27,
+      "domain": "Edge Computing",
       "first_seen": "2026-06-29",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-27"
     },
     "AI Model Optimization for LLM Inference": {
       "count": 1,
@@ -8674,9 +8684,9 @@
       "notes": []
     },
     "AI Agents": {
-      "count": 125,
+      "count": 126,
       "first_seen": "2026-06-20",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "notes": []
     },
     "AI Benchmarks": {
@@ -9730,9 +9740,9 @@
       "notes": []
     },
     "Generative Modeling": {
-      "count": 89,
+      "count": 90,
       "first_seen": "2026-06-23",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "notes": []
     },
     "Generative Modeling (LLMs)": {
@@ -9868,9 +9878,9 @@
       "notes": []
     },
     "LLM": {
-      "count": 106,
+      "count": 107,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "notes": []
     },
     "LLM (Codex)": {
@@ -11394,9 +11404,9 @@
       "notes": []
     },
     "AI Engineering": {
-      "count": 118,
+      "count": 119,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "notes": []
     },
     "AI Engineering and Optimization": {
@@ -11622,9 +11632,9 @@
       "notes": []
     },
     "Agentic Infrastructure": {
-      "count": 131,
+      "count": 132,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
       "notes": []
     },
     "Agritech": {

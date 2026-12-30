@@ -2540,6 +2540,18 @@
         }
       ]
     },
+    "HuggingFace": {
+      "count": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "rounds": [
+        {
+          "date": "2026-12-30",
+          "investors": [],
+          "round": "N/A"
+        }
+      ]
+    },
     "Human-Centered Computing Foundation": {
       "count": 1,
       "first_seen": "2026-06-29",
@@ -5274,9 +5286,9 @@
       ]
     },
     "Stripe": {
-      "count": 3,
+      "count": 4,
       "first_seen": "2026-08-16",
-      "last_seen": "2026-09-24",
+      "last_seen": "2026-12-30",
       "rounds": [
         {
           "date": "2026-08-16",
@@ -5293,6 +5305,11 @@
         {
           "date": "2026-09-24",
           "investors": "N/A",
+          "round": "N/A"
+        },
+        {
+          "date": "2026-12-30",
+          "investors": [],
           "round": "N/A"
         }
       ]
@@ -6769,6 +6786,12 @@
       "first_seen": "2026-08-25",
       "last_seen": "2026-08-25"
     },
+    "DPA4-OpenMD": {
+      "count": 1,
+      "domain": "Advanced Materials / Molecular Dynamics",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30"
+    },
     "DSpark": {
       "count": 1,
       "domain": "AI / LLM Optimization",
@@ -7074,6 +7097,12 @@
       "domain": "Semiconductor",
       "first_seen": "2026-09-21",
       "last_seen": "2026-09-21"
+    },
+    "Halide Perovskites Transport": {
+      "count": 1,
+      "domain": "Semiconductor Physics",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30"
     },
     "HiPHI Benchmark": {
       "count": 1,
@@ -9504,9 +9533,9 @@
       "notes": []
     },
     "Diffusion Transformers": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-30",
       "notes": []
     },
     "Digital Health": {
@@ -10217,6 +10246,12 @@
       "last_seen": "2026-07-14",
       "notes": []
     },
+    "Model Parameterization": {
+      "count": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "notes": []
+    },
     "Model Predictive Control": {
       "count": 1,
       "first_seen": "2026-11-24",
@@ -10224,9 +10259,9 @@
       "notes": []
     },
     "Model Quantization": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-09-09",
-      "last_seen": "2026-09-09",
+      "last_seen": "2026-12-30",
       "notes": []
     },
     "Modern Hopfield Networks": {
@@ -11426,9 +11461,9 @@
       "notes": []
     },
     "AI Engineering": {
-      "count": 120,
+      "count": 121,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-30",
       "notes": []
     },
     "AI Engineering and Optimization": {
@@ -11654,9 +11689,9 @@
       "notes": []
     },
     "Agentic Infrastructure": {
-      "count": 133,
+      "count": 134,
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-30",
       "notes": []
     },
     "Agritech": {
@@ -12491,6 +12526,12 @@
       "count": 14,
       "first_seen": "2026-06-30",
       "last_seen": "2026-11-24",
+      "notes": []
+    },
+    "Model Optimization": {
+      "count": 1,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
       "notes": []
     },
     "Network Infrastructure": {

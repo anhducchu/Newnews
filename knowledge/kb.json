@@ -4190,14 +4190,19 @@
       ]
     },
     "OpenBMB": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-09-16",
-      "last_seen": "2026-09-16",
+      "last_seen": "2027-01-02",
       "rounds": [
         {
           "date": "2026-09-16",
           "investors": "n/a",
           "round": "n/a"
+        },
+        {
+          "date": "2027-01-02",
+          "investors": [],
+          "round": "Open Source"
         }
       ]
     },
@@ -4490,9 +4495,9 @@
       ]
     },
     "Polymarket": {
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-10-17",
-      "last_seen": "2026-12-01",
+      "last_seen": "2027-01-02",
       "rounds": [
         {
           "date": "2026-10-17",
@@ -4503,6 +4508,11 @@
           "date": "2026-12-01",
           "investors": "not applicable",
           "round": "not applicable"
+        },
+        {
+          "date": "2027-01-02",
+          "investors": [],
+          "round": "Prediction Market"
         }
       ]
     },
@@ -6754,6 +6764,12 @@
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-28"
     },
+    "Cold Fusion Research": {
+      "count": 1,
+      "domain": "Advanced Physics",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
+    },
     "Colossus": {
       "count": 1,
       "domain": "early computing/cryptography",
@@ -7425,6 +7441,12 @@
       "domain": "Energy",
       "first_seen": "2026-06-22",
       "last_seen": "2026-06-22"
+    },
+    "Omni-modal Agent Optimization": {
+      "count": 1,
+      "domain": "AI Model Optimization",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02"
     },
     "Optimal Power Flow (OPF)": {
       "count": 1,
@@ -9950,6 +9972,12 @@
       "last_seen": "2026-08-11",
       "notes": []
     },
+    "Kokoro": {
+      "count": 1,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "notes": []
+    },
     "LLM": {
       "count": 109,
       "first_seen": "2026-06-19",
@@ -10214,6 +10242,12 @@
       "last_seen": "2026-06-20",
       "notes": []
     },
+    "MiniCPM-o": {
+      "count": 1,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "notes": []
+    },
     "Minigrid Energy": {
       "count": 1,
       "first_seen": "2026-12-12",
@@ -10239,9 +10273,9 @@
       "notes": []
     },
     "MoE": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-08-09",
-      "last_seen": "2026-08-09",
+      "last_seen": "2027-01-02",
       "notes": []
     },
     "Model Compression": {
@@ -10698,6 +10732,12 @@
       "count": 1,
       "first_seen": "2026-06-19",
       "last_seen": "2026-06-19",
+      "notes": []
+    },
+    "Qwen3-TTS": {
+      "count": 1,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
       "notes": []
     },
     "RAG": {
@@ -11441,9 +11481,9 @@
       "notes": []
     },
     "AI Application Layer": {
-      "count": 132,
+      "count": 133,
       "first_seen": "2026-06-19",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "notes": []
     },
     "AI Benchmarking": {
@@ -11483,9 +11523,9 @@
       "notes": []
     },
     "AI Engineering": {
-      "count": 122,
+      "count": 123,
       "first_seen": "2026-06-19",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "notes": []
     },
     "AI Engineering and Optimization": {
@@ -11711,9 +11751,9 @@
       "notes": []
     },
     "Agentic Infrastructure": {
-      "count": 135,
+      "count": 136,
       "first_seen": "2026-06-19",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "notes": []
     },
     "Agritech": {
